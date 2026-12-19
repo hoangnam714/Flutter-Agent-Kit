@@ -1,0 +1,9 @@
+{
+  "name": "flutter-agent-kit",
+  "version": "1.0.0",
+  "description": "Flutter agent instructions and skills for Codex, Claude Code and Antigravity",
+  "repository": "github:hoangnam714/Flutter-Agent-Kit",
+  "engines": { "node": ">=18" },
+  "bin": { "flutter-agent-kit": "cli.cjs" },
+  "files": ["cli.cjs", "AGENTS.md", "CLAUDE.md", "GEMINI.md", ".agents/skills/**/*.md", "docs/ai/*.md"]
+}
